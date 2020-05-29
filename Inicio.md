@@ -1,8 +1,6 @@
-# Universidad Politécnica Salesiana
+# Material del curso de Fundamentos de Programación 
 
-## Material del curso de Fundamentos de Programación 
-
-### Cuadernos de trabajo (Google Collab): 
+## Cuadernos de trabajo (Google Collab): 
 
 * Sesión de Clases - [16 de mayo de 2020](https://colab.research.google.com/drive/19rEhLcRfSgDE5f4PjxkhwNbAWHb34T4M)
   * Variables Numéricas y Objetos.
