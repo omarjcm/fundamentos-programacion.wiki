@@ -18,7 +18,7 @@ Material del curso.
   * Ejercicios 
 * Sesión de Clases - [26 de mayo de 2020](https://colab.research.google.com/drive/1_2L-sIDM-JFpiew1aYctKTUD7DRLtzDZ)
   * Slicing
-* Sesión de Clases - [28 de mayo de 2020](https://colab.research.google.com/drive/1dG5UaCSyDQ8I6Pb_8A1s7zM-rKNjNj1O) [ver video](https://cedia.zoom.us/rec/play/v8F-dLqspjw3HYWUtQSDAPV8W47rKq2s2yAer_VbyBu1UXAGYVWgZbJEZeKvBWAyf5RjRCZGog79VWZo?continueMode=true&_x_zm_rtaid=KGH1wf_0QSq_9kQLnCif_w.1590771723710.26b40abc014bc210a12d0e6fcac4f08f&_x_zm_rhtaid=420)
+* Sesión de Clases - [28 de mayo de 2020](https://colab.research.google.com/drive/1dG5UaCSyDQ8I6Pb_8A1s7zM-rKNjNj1O) [[ver video](https://cedia.zoom.us/rec/play/v8F-dLqspjw3HYWUtQSDAPV8W47rKq2s2yAer_VbyBu1UXAGYVWgZbJEZeKvBWAyf5RjRCZGog79VWZo?continueMode=true&_x_zm_rtaid=KGH1wf_0QSq_9kQLnCif_w.1590771723710.26b40abc014bc210a12d0e6fcac4f08f&_x_zm_rhtaid=420)]
   * Tuplas
   * Booleanos y Comparaciones
   * Módulos
