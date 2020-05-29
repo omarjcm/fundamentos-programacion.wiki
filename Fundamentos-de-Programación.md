@@ -1,4 +1,4 @@
-# Material del curso de Fundamentos de Programación 
+Material del curso. 
 
 ## Cuadernos de trabajo (Google Collab): 
 
