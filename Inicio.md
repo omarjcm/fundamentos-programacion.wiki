@@ -11,7 +11,7 @@ Material del curso.
     * Condicionales
     * Bucles condicionales
   * Ejemplos
-* Sesión de Clases - [21 de mayo de 2020] https://colab.research.google.com/drive/1w14g1NtMfidxJqL6iV424p2OhSNrJepm) [[ver video](https://cedia.zoom.us/rec/play/v5wvJu75qT43TIeQtgSDC_F8W47sfaKs1XRP-fRbmUi3AXBXYVWkZeAUYus4rLgIo-KBK69dLSQVVynx?continueMode=true&_x_zm_rtaid=KGH1wf_0QSq_9kQLnCif_w.1590771723710.26b40abc014bc210a12d0e6fcac4f08f&_x_zm_rhtaid=420)]
+* Sesión de Clases - [21 de mayo de 2020](https://colab.research.google.com/drive/1w14g1NtMfidxJqL6iV424p2OhSNrJepm) [[ver video](https://cedia.zoom.us/rec/play/v5wvJu75qT43TIeQtgSDC_F8W47sfaKs1XRP-fRbmUi3AXBXYVWkZeAUYus4rLgIo-KBK69dLSQVVynx?continueMode=true&_x_zm_rtaid=KGH1wf_0QSq_9kQLnCif_w.1590771723710.26b40abc014bc210a12d0e6fcac4f08f&_x_zm_rhtaid=420)]
   * Ejemplos
 * Sesión de Clases - [23 de mayo de 2020](https://colab.research.google.com/drive/1fhdW8u9g_PDcLOOEX9-k5XOkzDPL0bNA) [[ver video](https://cedia.zoom.us/rec/play/7sd-dr3-rG43GYeVsASDAKUtW9S9KvishydIr_AEykrgU3JQOwX0YLNEYc36hUnQTDYyScCuWgMZboM?continueMode=true&_x_zm_rtaid=KGH1wf_0QSq_9kQLnCif_w.1590771723710.26b40abc014bc210a12d0e6fcac4f08f&_x_zm_rhtaid=420)]
   * Listas
